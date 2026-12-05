@@ -4,12 +4,13 @@
     package = pkgs.postgresql_17;
     enable = true;
     # settings.password_encryption = "scram-sha-256";
-    ensureDatabases = [ "invidious" "nextcloud" "dispatcharr" "firefly-iii" ];
+    ensureDatabases = [ "invidious" "nextcloud" "dispatcharr" "firefly-iii" "n8n" ];
     ensureUsers = [
       { name = "invidious"; ensureDBOwnership = true; }
       { name = "nextcloud"; ensureDBOwnership = true; }
       { name = "dispatcharr"; ensureDBOwnership = true; }
       { name = "firefly-iii"; ensureDBOwnership = true; }
+      { name = "n8n"; ensureDBOwnership = true; }
     ];
     authentication = pkgs.lib.mkForce ''
       # TYPE  DATABASE        USER            ADDRESS                 METHOD

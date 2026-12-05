@@ -18,6 +18,7 @@
     slskd
     calibre
     invidious
+    n8n
     # rtorrent #### TODO!
     transmission
     betanin

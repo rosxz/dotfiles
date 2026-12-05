@@ -52,8 +52,9 @@ in {
 	dbhost = "/run/postgresql"; # nextcloud will add /.s.PGSQL.5432 by itself
         dbname = "nextcloud";
         # dbpassFile = config.age.secrets.nextcloud-db-pass.path;
-        adminpassFile = config.age.secrets.nextcloud-admin-pass.path;
-        adminuser = "admin";
+        # DEPRECATED # adminpassFile = config.age.secrets.nextcloud-admin-pass.path;
+        # DEPRECATED # adminuser = "admin";
+	# To create an admin user after the installation, use nextcloud-occ user:add <username> and nextcloud-occ group:adduser admin <username>.
       };
     };
   };

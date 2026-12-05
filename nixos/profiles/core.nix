@@ -192,16 +192,14 @@ D /var/tmp 1777 root root 30d
     EDITOR = "nvim";
     VISUAL = "nvim";
   };
-  services.journald.extraConfig = ''
+  services.journald.settings.Journal = {
     # Limit total log size on disk to 500MB
-    SystemMaxUse=500M
-
+    SystemMaxUse="500M";
     # Limit a single log file to 100MB before rotating
-    SystemMaxFileSize=100M
-
+    SystemMaxFileSize="100M";
     # Keep logs for a maximum of 2 weeks
-    MaxRetentionSec=2week
-  '';
+    MaxRetentionSec="2week";
+  };
 
   system.stateVersion = lib.mkDefault "22.05";
 }

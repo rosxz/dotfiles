@@ -27,12 +27,13 @@
     	email = "robots@moniz.pt";
     	group = config.services.nginx.group;
       	dnsProvider = "cloudflare";
-      	dnsPropagationCheck = true;
+      	#dnsPropagationCheck = true;
+	dnsAuthoritativePropagationCheck = true;
     };
     certs."moniz.pt" = {
       domain = "moniz.pt";
       extraDomainNames = [ "*.moniz.pt" ];
-      environmentFile = /var/lib/secrets/nginx/acme; # TODO
+      environmentFile = "/var/lib/secrets/nginx/acme"; # TODO
     };
   };
 
