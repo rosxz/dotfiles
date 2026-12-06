@@ -21,7 +21,7 @@ in {
   services = {
     nextcloud = {
       enable = true;
-      package = pkgs.nextcloud34; # Need to manually increment with every update
+      package = pkgs.nextcloud35; # Need to manually increment with every update
       hostName = domain;
       configureRedis = true;
       database.createLocally = true;
