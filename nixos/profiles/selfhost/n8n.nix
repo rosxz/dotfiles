@@ -4,6 +4,7 @@
 let domain = "n8n.moniz.pt"; in
 {
   age.secrets.n8n-runners-auth-token.file = "${self}/secrets/n8n-runners-auth-token.age";
+  age.secrets.n8n-runners-auth-token.file = "${self}/secrets/n8n-encryption-key.age";
 
   services.n8n = {
     enable = true;
@@ -17,7 +18,7 @@ let domain = "n8n.moniz.pt"; in
       N8N_PROXY_HOPS = "1";             # Trust X-Forwarded-* headers from Nginx
       WEBHOOK_URL = "https://n8n.moniz.pt";
 
-      N8N_ENCRYPTION_KEY = "8PFRz/L4VppyoBmISqp1ocKgLb7KgNlYEPZLrXe4tX0=";
+      N8N_ENCRYPTION_KEY_FILE = config.age.secrets.n8n-encryption-key.path;
       N8N_RUNNERS_AUTH_TOKEN_FILE = config.age.secrets.n8n-runners-auth-token.path;
 
       DB_TYPE = "postgresdb";
