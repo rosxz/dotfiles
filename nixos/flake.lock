@@ -79,22 +79,6 @@
         "type": "github"
       }
     },
-    "pin-transmission405": {
-      "locked": {
-        "lastModified": 1717512419,
-        "narHash": "sha256-ejFAG3+MD+Mtg8Xzq2I2+yhacdZG6+5QsgrAnNulSTw=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "bf16ab6fce7e0e6e463685723116548c94754bb3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "bf16ab6fce7e0e6e463685723116548c94754bb3",
-        "type": "github"
-      }
-    },
     "pin-unstable": {
       "locked": {
         "lastModified": 1793876309,
@@ -117,7 +101,6 @@
         "home-manager": "home-manager",
         "musnix": "musnix",
         "nixpkgs": "nixpkgs",
-        "pin-transmission405": "pin-transmission405",
         "pin-unstable": "pin-unstable"
       }
     }

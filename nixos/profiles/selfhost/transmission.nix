@@ -26,7 +26,6 @@ in
 
   services.transmission = {
 	enable = true;
-	package = pkgs.transmission405.transmission_4;
 	group = "media";
 	openFirewall = true;
 	openPeerPorts = true;
