@@ -4,7 +4,7 @@
 let domain = "n8n.moniz.pt"; in
 {
   age.secrets.n8n-runners-auth-token.file = "${self}/secrets/n8n-runners-auth-token.age";
-  age.secrets.n8n-runners-auth-token.file = "${self}/secrets/n8n-encryption-key.age";
+  age.secrets.n8n-encryption-key.file = "${self}/secrets/n8n-encryption-key.age";
 
   services.n8n = {
     enable = true;
